@@ -1,4 +1,4 @@
-# See https://www.fast-downward.org/ForDevelopers/CMake
+# See https://www.fast-downward.org/latest/for-developers/cmake/
 # for general information on adding source files and CMake libraries.
 #
 # All libraries are enabled by default and users can disable them by specifying
@@ -929,7 +929,6 @@ create_fast_downward_library(
         pdbs/max_cliques
         pdbs/pattern_cliques
         pdbs/pattern_collection_information
-        pdbs/pattern_collection_generator_combo
         pdbs/pattern_collection_generator_disjoint_cegar
         pdbs/pattern_collection_generator_genetic
         pdbs/pattern_collection_generator_hillclimbing
